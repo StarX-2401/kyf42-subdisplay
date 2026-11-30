@@ -33,3 +33,19 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# --- this project ---------------------------------------------------------
+# local analysis artifacts: pulled vendor APKs/jars, decompiled code, build dir
+work/
+# third-party tool download
+tools/jadx/
+tools/jadx.zip
+# local media sample (copyrighted)
+badapple.mp4
+# task brief, not published
+brief.md
+# python
+__pycache__/
+*.pyc
+# apksigner v4 side files
+*.idsig

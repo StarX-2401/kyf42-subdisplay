@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="128px"
+    android:layout_height="36px"
+    android:background="#FF000000">
+
+    <TextView
+        android:id="@+id/hello"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical|start"
+        android:layout_marginStart="4px"
+        android:text="KYF42"
+        android:textColor="#FFFFFFFF"
+        android:textSize="16px"
+        android:textStyle="bold"
+        android:typeface="monospace" />
+
+    <TextView
+        android:id="@+id/sub"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="4px"
+        android:text="sub-display"
+        android:textColor="#FFFFFFFF"
+        android:textSize="9px"
+        android:typeface="monospace" />
+</FrameLayout>

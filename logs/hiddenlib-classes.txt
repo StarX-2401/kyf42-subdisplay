@@ -1,0 +1,15 @@
+﻿android.hidl.base.V1_0.DebugInfo
+android.hidl.base.V1_0.DebugInfo$Architecture
+android.hidl.base.V1_0.IBase
+android.hidl.base.V1_0.IBase$Proxy
+android.hidl.base.V1_0.IBase$Stub
+com.kyocera.hiddenlib.HiddenLib
+vendor.kyocera.hardware.kcjprop.V1_0.IKcjprop
+vendor.kyocera.hardware.kcjprop.V1_0.IKcjprop$Proxy
+vendor.kyocera.hardware.kcjprop.V1_0.IKcjprop$Stub
+vendor.kyocera.hardware.kcjprop.V1_0.IKcjprop$Stub$1
+vendor.kyocera.hardware.kcjprop.V1_0.IKcjprop$Stub$2
+vendor.kyocera.hardware.kcjprop.V1_0.IKcjprop$Stub$3
+vendor.kyocera.hardware.kcjprop.V1_0.IKcjprop$getCallback
+vendor.kyocera.hardware.kcjprop.V1_0.IKcjprop$getDefaultValueCallback
+vendor.kyocera.hardware.kcjprop.V1_0.IKcjprop$kcjpropjni_common_accessCallback

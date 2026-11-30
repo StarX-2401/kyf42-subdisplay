@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="128px"
+    android:layout_height="36px"
+    android:orientation="vertical"
+    android:background="#FF000000">
+
+    <!-- 1: pure red  (565 F800) -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0px"
+        android:layout_weight="1"
+        android:background="#FFFF0000" />
+
+    <!-- 2: pure green (565 07E0) -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0px"
+        android:layout_weight="1"
+        android:background="#FF00FF00" />
+
+    <!-- 3: pure blue (565 001F) -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0px"
+        android:layout_weight="1"
+        android:background="#FF0000FF" />
+
+    <!-- 4: white (565 FFFF) -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0px"
+        android:layout_weight="1"
+        android:background="#FFFFFFFF" />
+
+    <!-- 5: dark blue half (565 ~0010) -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0px"
+        android:layout_weight="1"
+        android:background="#FF000080" />
+</LinearLayout>

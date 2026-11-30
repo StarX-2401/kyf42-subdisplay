@@ -1,0 +1,2 @@
+﻿com.qti.server.power.ShutdownOem
+com.qti.server.power.SubSystemShutdown

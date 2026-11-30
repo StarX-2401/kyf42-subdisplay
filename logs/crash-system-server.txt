@@ -1,0 +1,45 @@
+﻿Drop box contents: 300 entries
+Max entries: 300
+Low priority rate limit period: 2000 ms
+Low priority tags: {data_app_wtf, keymaster, system_server_wtf, system_app_strictmode, system_app_wtf, system_server_strictmode, data_app_strictmode, netstats}
+Searching for: system_server_crash
+
+========================================
+2026-06-30 17:57:02 system_server_crash (text, 798 bytes)
+Process: system_server
+Build: KYOCERA/KYF42_jp_kdi/KYF42:10/1.150PR.0145.a/1.150PR.0145.a:user/release-keys
+
+java.lang.NullPointerException: Attempt to invoke virtual method 'int java.util.ArrayList.size()' on a null object reference
+	at jp.kyocera.server.sublcd.SubLcdNotificationRecords.addRecord(SubLcdNotificationRecords.java:63)
+	at jp.kyocera.server.sublcd.SubLcdManagerService.enqueueNotificationInternal(SubLcdManagerService.java:361)
+	at jp.kyocera.server.sublcd.SubLcdManagerService.access$700(SubLcdManagerService.java:32)
+	at jp.kyocera.server.sublcd.SubLcdManagerService$MainHandler.handleMessage(SubLcdManagerService.java:124)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loop(Looper.java:214)
+	at android.os.HandlerThread.run(HandlerThread.java:67)
+
+========================================
+2026-06-30 17:57:02 system_server_crash (text, 1763 bytes)
+Process: system_server
+Build: KYOCERA/KYF42_jp_kdi/KYF42:10/1.150PR.0145.a/1.150PR.0145.a:user/release-keys
+
+java.lang.NullPointerException: Attempt to invoke virtual method 'int android.graphics.drawable.ColorDrawable.getColor()' on a null object reference
+	at jp.kyocera.server.sublcd.draw.SubLcdTextViewDelegate.onTextChanged(SubLcdTextViewDelegate.java:137)
+	at android.widget.SubLcdTextView.onTextChanged(SubLcdTextView.java:102)
+	at android.widget.TextView.setText(TextView.java:6388)
+	at android.widget.TextView.setText(TextView.java:6202)
+	at android.widget.TextView.setText(TextView.java:6154)
+	at jp.kyocera.server.sublcd.draw.ViewDrawer.createTemplateLayout(ViewDrawer.java:163)
+	at jp.kyocera.server.sublcd.draw.ViewDrawer.init(ViewDrawer.java:79)
+	at jp.kyocera.server.sublcd.statecontroller.InterruptStateBehavior.onPrepareDraw(InterruptStateBehavior.java:130)
+	at jp.kyocera.server.sublcd.statecontroller.InterruptStateBehavior.onPrepareDraw(InterruptStateBehavior.java:33)
+	at jp.kyocera.server.sublcd.statecontroller.StateBehavior.prepareDraw(StateBehavior.java:73)
+	at jp.kyocera.server.sublcd.statecontroller.SubLcdStateController.processEvent(SubLcdStateController.java:219)
+	at jp.kyocera.server.sublcd.statecontroller.SubLcdStateController.processEvents(SubLcdStateController.java:205)
+	at jp.kyocera.server.sublcd.SubLcdManagerService.controlSubLcdState(SubLcdManagerService.java:327)
+	at jp.kyocera.server.sublcd.SubLcdManagerService.access$000(SubLcdManagerService.java:32)
+	at jp.kyocera.server.sublcd.SubLcdManagerService$MainHandler.handleMessage(SubLcdManagerService.java:106)
+	at android.os.Handler.dispatchMessage(Handler.java:107)
+	at android.os.Looper.loop(Looper.java:214)
+	at android.os.HandlerThread.run(HandlerThread.java:67)
+

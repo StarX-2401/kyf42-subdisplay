@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="128px"
+    android:layout_height="36px"
+    android:background="#FF000000">
+
+    <android.widget.SubLcdTextView
+        android:id="@android:id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="3px"
+        android:layout_marginTop="2px"
+        android:singleLine="true"
+        android:background="#FF000000"
+        android:textColor="#FFFFFFFF"
+        android:textSize="10px"
+        android:typeface="monospace" />
+
+    <android.widget.SubLcdTextView
+        android:id="@android:id/text1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:layout_marginStart="3px"
+        android:singleLine="true"
+        android:background="#FF000000"
+        android:textColor="#FFFFFFFF"
+        android:textSize="14px"
+        android:textStyle="bold"
+        android:typeface="monospace" />
+
+    <android.widget.SubLcdTextView
+        android:id="@android:id/text2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginStart="3px"
+        android:layout_marginBottom="2px"
+        android:singleLine="true"
+        android:background="#FF000000"
+        android:textColor="#FFFFFFFF"
+        android:textSize="10px"
+        android:typeface="monospace" />
+</FrameLayout>
