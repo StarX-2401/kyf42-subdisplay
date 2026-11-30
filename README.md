@@ -1,5 +1,7 @@
 # kyf42-displaycontrol
 
+Warning: This is ai slop vibecoded!!!
+
 Control the 128x36 outer OLED of the Kyocera GRATINA KYF42 (Android 10) over
 adb, without root.
 
